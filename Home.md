@@ -8,7 +8,7 @@
 
 # Overview
 
-Psi4Education is the education and outreach program of the [Psi4](psicode.org)
+Psi4Education is the education and outreach program of the [Psi4](https://www.psicode.org)
 electronic structure software package.  Psi4Education offers a suite of "dry"
 computational chemistry lab activities, suitable for classes across the chemistry
 curriculum. 
